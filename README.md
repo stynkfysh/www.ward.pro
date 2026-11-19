@@ -12,4 +12,4 @@ Real Estate Appraiser (license AR036053), appraising since 2004.
   and retrospective appraisals statewide.
 - Sister site of [brianward.com](https://www.brianward.com); content written independently.
 
-Contact: (619) 630-9273 · contact@Ward.pro
+Contact: (858) 215-1624 · contact@Ward.pro
