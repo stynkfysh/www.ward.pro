@@ -1,1 +1,10 @@
-/services/pmi-removal-appraisals  /appraisal-fees  301
+/areas/:slug https://www.brianward.com/areas/:slug 301
+/counties/* https://www.date-of-death.com/ 301
+/services/date-of-death* /step-up-basis-estimator 301
+/services/prop-19* /prop-19-calculator 301
+/services/estate* /estate-deadlines 301
+/services/* /which-appraisal 301
+/service-area* /which-appraisal 301
+/appraisal-fees* https://www.date-of-death.com/ 301
+/reviews* https://www.brianward.com/reviews 301
+/faq* / 301
