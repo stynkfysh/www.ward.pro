@@ -9,6 +9,7 @@ Free calculators: stepped-up basis (IRC 1014, CA community property), Prop 19 pa
 - [prop-19-calculator.html](https://www.ward.pro/prop-19-calculator)
 - [estate-deadlines.html](https://www.ward.pro/estate-deadlines)
 - [which-appraisal.html](https://www.ward.pro/which-appraisal)
+- [rmd-real-estate-calculator.html](https://www.ward.pro/rmd-real-estate-calculator)
 - [index.html](https://www.ward.pro/)
 - [contact.html](https://www.ward.pro/contact)
 - [about.html](https://www.ward.pro/about)
